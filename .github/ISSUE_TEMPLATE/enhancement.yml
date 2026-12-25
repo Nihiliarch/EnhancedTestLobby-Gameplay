@@ -1,0 +1,45 @@
+name: "💡 Suggestion / Предложение"
+description: "Suggest a new feature or improvement / Предложить новую фичу или улучшение"
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Проверьте, не предлагал ли кто-то эту идею раньше. Если тикет уже существует, поддержите его реакцией 👍.
+        Please search existing suggestions first. If your idea is already listed, upvote it with 👍.
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Feature Summary / Суть предложения"
+      description: "Что именно вы предлагаете добавить или изменить? / What would you like to add or improve?"
+      placeholder: "Кратко опишите идею... / Briefly describe your idea..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: justification
+    attributes:
+      label: "Why is this needed? / Обоснование необходимости"
+      description: "Зачем нужна эта функция, какую проблему она решает и какую пользу даст игрокам? / What problem does this solve, and why is it necessary?"
+      placeholder: "Сейчас при тестировании неудобно... Добавление этой функции позволит... / Currently it is inconvenient to... This feature will allow..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "How should it work? / Как это должно работать (опционально)"
+      description: "Детали реализации, интерфейс, команды или примеры / Details on UI, commands, or examples."
+      placeholder: "Например, кнопка в меню или конкретное поведение..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Checklist / Проверка перед отправкой"
+      options:
+        - label: "Я проверил существующие предложения — такой идеи ещё нет / I searched existing suggestions for duplicates"
+          required: true
