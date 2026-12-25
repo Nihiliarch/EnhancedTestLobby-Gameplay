@@ -7,7 +7,6 @@ Bug tracker and suggestions for Enhanced Test Lobby
 Official bug tracker and suggestion board for **Enhanced Test Lobby**.
 Официальный трекер багов и предложений для **Enhanced Test Lobby**.
 
-👉 **[Create a New Ticket / Создать новый тикет](https://github.com/Nihiliarch/EnhancedTestLobby-Gameplay/issues/new/choose)**
 
 ---
 
