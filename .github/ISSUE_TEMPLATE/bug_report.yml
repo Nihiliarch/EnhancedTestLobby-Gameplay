@@ -1,0 +1,61 @@
+name: "🐛 Bug Report / Сообщить о баге"
+description: "Report a bug with step-by-step reproduction / Сообщить об ошибке с пошаговым воспроизведением"
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Перед созданием тикета проверьте поиск — возможно, об этом баге уже сообщили. Если тикет уже существует, просто поставьте ему реакцию 👍.
+        Before submitting, please search existing issues. If this bug is already reported, add a 👍 reaction instead of creating a duplicate.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Bug Description / Описание бага"
+      description: "Кратко опишите суть проблемы / Briefly describe what went wrong."
+      placeholder: "Что именно сломалось? / What happened?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to Reproduce / Шаги воспроизведения"
+      description: "Опишите точный пошаговый сценарий, чтобы проблему можно было гарантированно повторить / Exact step-by-step instructions to reliably reproduce the bug."
+      placeholder: |
+        1. Запустить лобби с настройками... / Start lobby with settings...
+        2. Выбрать героя / предмет... / Pick hero / item...
+        3. Сделать действие... / Perform action...
+        4. Происходит ошибка / Bug occurs
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: "Actual vs Expected Result / Фактический и ожидаемый результат"
+      description: "Что происходит сейчас и как должно работать / What happens now vs what should happen."
+      placeholder: |
+        Фактический / Actual: ...
+        Ожидаемый / Expected: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: "Screenshots, Video, or Console Logs / Скриншоты, видео или логи консоли"
+      description: "Перетащите файлы прямо в это окно или вставьте текст ошибки из консоли / Drag & drop files here or paste console errors."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Checklist / Проверка перед отправкой"
+      options:
+        - label: "Я проверил существующие тикеты — дубликата нет / I searched existing issues for duplicates"
+          required: true
+        - label: "В этом тикете описан только один баг / This ticket covers only one bug"
+          required: true
