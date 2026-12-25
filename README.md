@@ -1,8 +1,4 @@
 # EnhancedTestLobby-Gameplay
-Bug tracker and suggestions for Enhanced Test Lobby
-
-
-# EnhancedTestLobby-Gameplay
 
 Official bug tracker and suggestion board for **Enhanced Test Lobby**.
 Официальный трекер багов и предложений для **Enhanced Test Lobby**.
